@@ -10,7 +10,7 @@ inputs:
   skrog-version:
     description: Skrog release version to install or "latest".
     required: false
-    default: "0.16.3" # renovate: datasource=github-releases depName=wslkit/skrog versioning=semver
+    default: "0.16.4" # renovate: datasource=github-releases depName=wslkit/skrog versioning=semver
   enable-unix-socket:
     description: Enable Unix socket `/var/run/docker.sock`.
     required: false
